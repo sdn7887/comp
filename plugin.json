@@ -1,0 +1,12 @@
+{
+  "name": "ai-company-core",
+  "displayName": "ودنوح للبرمجيات — AI Company Core",
+  "version": "1.0.0",
+  "homepage": "https://2-aa.com",
+  "description": "Core virtual software company bundle for ودنوح للبرمجيات (2-aa.com): AI team (CTO, Product Manager, Frontend Dev, Backend Dev, UI/UX Designer), CEO orchestration rules, and operational skills for launching software projects, hiring new AI employees, and running executive briefings.",
+  "suggestedPrompts": [
+    "أريد إطلاق الموقع الرسمي لشركة ودنوح للبرمجيات على الدومين 2-aa.com",
+    "أعطني تقريراً تنفيذياً عن حالة الشركة والمشاريع والخطوات القادمة",
+    "نحتاج إلى توظيف مطور واجهات أمامية ومطور خلفية في الشركة"
+  ]
+}
